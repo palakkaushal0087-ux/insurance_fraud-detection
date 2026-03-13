@@ -1,0 +1,14 @@
+{
+  "model": "Logistic Regression",
+  "roc_auc": 0.9984,
+  "avg_precision": 0.9913,
+  "f1_fraud": 0.9542,
+  "precision_fraud": 0.9359,
+  "recall_fraud": 0.9733,
+  "f1_macro": 0.973,
+  "true_negatives": 840,
+  "false_positives": 10,
+  "false_negatives": 4,
+  "true_positives": 146,
+  "model_name": "Logistic Regression"
+}

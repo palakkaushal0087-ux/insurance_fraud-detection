@@ -1,0 +1,5 @@
+model,roc_auc,avg_precision,f1_fraud,precision_fraud,recall_fraud,f1_macro,true_negatives,false_positives,false_negatives,true_positives
+Logistic Regression,0.9984,0.9913,0.9542,0.9359,0.9733,0.973,840,10,4,146
+Decision Tree,0.948,0.8814,0.8774,0.85,0.9067,0.9275,826,24,14,136
+Random Forest,0.9976,0.9882,0.9262,0.9324,0.92,0.9566,840,10,12,138
+Gradient Boosting,0.9967,0.9876,0.9517,0.9857,0.92,0.9718,848,2,12,138
